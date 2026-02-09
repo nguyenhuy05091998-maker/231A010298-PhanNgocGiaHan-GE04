@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Discovery App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <button class="hamburger" id="hamburgerBtn">☰</button>
+        <h1>🎬 Movie Discovery</h1>
+        <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+        </label>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <h3>🔍 Tìm kiếm</h3>
+            <input type="text" id="searchInput" placeholder="Nhập tên phim...">
+
+            <h3>🎭 Thể loại</h3>
+            <div id="genreList"></div>
+        </aside>
+
+        <!-- Main -->
+        <main class="main-content" id="movieList">
+            <!-- Movies will be rendered here -->
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img id="modalPoster" alt="Poster">
+            <h2 id="modalTitle"></h2>
+            <p id="modalYear"></p>
+            <p id="modalGenre"></p>
+            <p id="modalDirector"></p>
+            <p id="modalActors"></p>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
